@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+pydantic-settings
+python-dotenv
+qdrant-client
+ollama
+tenacity
+langgraph
+langchain-core
+pytest
+httpx
